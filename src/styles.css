@@ -1,1 +1,5 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  background-color: rgba(12, 12, 13, 0.893);
+  color: rgb(255, 255, 255);
+}
